@@ -12,7 +12,7 @@
     "postinstall": "patch-package"
   },
   "devDependencies": {
-    "prettier": "3.9.10",
+    "prettier": "3.10.1",
     "typescript": "5.9.3"
   },
   "dependencies": {
