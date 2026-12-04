@@ -114,7 +114,7 @@ export const MessageGroupComponent = React.memo(function MessageGroupComponent({
     if (group.role === 'assistant') {
       containerClass += ' border border-gray-200 dark:border-gray-700 rounded-lg p-3 bg-gray-50 dark:bg-gray-800';
     } else if (isUserMessage) {
-      containerClass += ' rounded-lg p-3 bg-blue-600';
+      containerClass += ' rounded-lg p-3 bg-blue-200 dark:bg-blue-600';
     }
   }
 
@@ -124,12 +124,12 @@ export const MessageGroupComponent = React.memo(function MessageGroupComponent({
   // For assistant messages, apply corresponding left alignment
   const userMessageStyle =
     floatUserMessages && isUserMessage
-      ? ({ marginLeft: 'auto', width: 'fit-content', maxWidth: '80%' } as React.CSSProperties)
+      ? ({ marginLeft: 'auto', width: 'fit-content', maxWidth: '90%' } as React.CSSProperties)
       : undefined;
 
   const nonUserMessageStyle =
     floatUserMessages && !isUserMessage
-      ? ({ marginRight: 'auto', width: 'fit-content', maxWidth: '80%' } as React.CSSProperties)
+      ? ({ marginRight: 'auto', width: 'fit-content', maxWidth: '90%' } as React.CSSProperties)
       : undefined;
 
   return (
