@@ -69,7 +69,7 @@
     "@octokit/rest": "22.0.1",
     "@slack/bolt": "4.7.3",
     "js-yaml": "4.3.2",
-    "jsdom": "26.1.0",
+    "jsdom": "27.4.0",
     "mermaid": "11.17.2",
     "p-retry": "6.2.1",
     "sharp": "0.35.5",
@@ -78,7 +78,7 @@
   },
   "devDependencies": {
     "@types/js-yaml": "4.0.9",
-    "@types/jsdom": "21.1.7",
+    "@types/jsdom": "27.0.0",
     "@types/node": "22.20.5",
     "@types/web-push": "3.6.4",
     "@types/yauzl-promise": "4.0.1",
