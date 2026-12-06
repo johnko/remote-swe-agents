@@ -82,7 +82,7 @@
     "@types/node": "22.20.5",
     "@types/web-push": "3.6.4",
     "@types/yauzl-promise": "4.0.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.1",
     "typescript": "5.9.3",
     "vitest": "5.1.2",
     "zod": "4.6.7"
