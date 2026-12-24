@@ -13,7 +13,7 @@
     "cdk": "cdk"
   },
   "devDependencies": {
-    "@types/aws-lambda": "8.10.164",
+    "@types/aws-lambda": "8.10.165",
     "@types/jest": "29.5.14",
     "@types/node": "22.20.5",
     "aws-cdk": "2.1149.0",
