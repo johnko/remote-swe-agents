@@ -25,7 +25,7 @@
     "@aws-sdk/client-sts": "3.1179.0",
     "@aws-sdk/credential-providers": "3.1179.0",
     "@aws-sdk/lib-dynamodb": "3.1179.0",
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@remote-swe-agents/agent-core": "file:../agent-core",
     "@slack/bolt": "4.7.3",
     "@strands-agents/sdk": "1.28.0",
