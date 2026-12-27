@@ -15,7 +15,7 @@
     "@actions/github": "9.1.1",
     "@octokit/rest": "22.0.1",
     "@remote-swe-agents/agent-core": "file:../agent-core",
-    "tsx": "4.23.15"
+    "tsx": "4.23.16"
   },
   "devDependencies": {
     "@types/node": "22.20.5",
