@@ -69,7 +69,7 @@
     "@octokit/rest": "22.0.1",
     "@slack/bolt": "4.7.3",
     "js-yaml": "4.3.3",
-    "jsdom": "26.1.0",
+    "jsdom": "29.1.1",
     "mermaid": "11.17.2",
     "p-retry": "6.2.1",
     "sharp": "0.35.6",
